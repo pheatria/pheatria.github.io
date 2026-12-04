@@ -67,7 +67,7 @@ h1 {
 .editor {
   flex: none;          /* flex 아이템으로 자동 늘어남 방지 (핵심) */
   width: 100%;
-  height: 700px;       /* 원하는 모바일 고정 높이 (예: 300px 또는 45dvh) */
+  height: 300px;       /* 원하는 모바일 고정 높이 (예: 300px 또는 45dvh) */
   box-sizing: border-box;
   font-family: "Monapo", "MS PGothic", "MS P Gothic", "IPAMonaPGothic", sans-serif;
   font-size: 11px;
@@ -88,7 +88,7 @@ h1 {
   flex: none;
   width: 100%;
   max-width: 100%;
-  height: 700px;
+  height: 300px;
   box-sizing: border-box;
   background: var(--card);
   border: 1px solid var(--line);
