@@ -3,7 +3,7 @@ import { openDB } from "idb";
 
 const DB_NAME = "aa-library";
 const STORE_NAME = "links";
-
+ 
 const dbPromise = openDB(DB_NAME, 1, {
   upgrade(db) {
     if (!db.objectStoreNames.contains("aas")) {
