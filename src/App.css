@@ -469,3 +469,26 @@ small {
   cursor: pointer;
   font-size: 13px;
 }
+
+/* 링크 보관함 액션 버튼 간격 및 팝업 내 링크 스타일 */
+.aa-library-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.aa-popup {
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--line);
+}
+
+.aa-popup a.aa-popup-name {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.aa-popup a.aa-popup-name:hover {
+  text-decoration: underline;
+}
