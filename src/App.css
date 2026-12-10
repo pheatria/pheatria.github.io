@@ -2,7 +2,7 @@
   font-family: "Monapo";
   src: url("./assets/fonts/Monapo.woff2") format("woff2");
 }
-
+ 
 :root {
   --bg: #fff;
   --fg: #1a1a1a;
