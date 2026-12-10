@@ -155,6 +155,7 @@ export default function App() {
       <small className="message">{message}</small>
 
       <LinkSection say={say} />
+      <BookmarkSection say={say} />
 
       <p>
         <small>폰트: Monapo (IPA Font License v1.0)</small>
