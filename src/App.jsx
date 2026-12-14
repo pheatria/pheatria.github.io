@@ -9,6 +9,7 @@ import DiceBar from "./components/DiceBar";
 import CursorControl from "./components/CursorControl";
 import VoiceInput from "./components/VoiceInput";
 import ScriptModal from "./components/ScriptModal";
+import BookmarkSection from "./components/BookmarkSection";
  
 const SNIPPETS = ["『", "』","\u3000", "[hr]"];
 const MIN_FONT = 4;
@@ -155,6 +156,7 @@ export default function App() {
       <small className="message">{message}</small>
 
       <LinkSection say={say} />
+      <BookmarkSection say={say} />
 
       <p>
         <small>폰트: Monapo (IPA Font License v1.0)</small>
