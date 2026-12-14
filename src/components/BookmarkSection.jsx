@@ -1,17 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { openDB } from "idb";
 
-const DB_NAME = "aa-library";
+const DB_NAME = "aa-bookmarks";
 const STORE_NAME = "links";
- 
-const dbPromise = openDB(DB_NAME, 2, {
-  upgrade(db) {
-    if (!db.objectStoreNames.contains("aas")) {
-      db.createObjectStore("aas", { keyPath: "id" });
-    }
 
-    if (!db.objectStoreNames.contains("links")) {
-      db.createObjectStore("links", { keyPath: "id" });
+const dbPromise = openDB(DB_NAME, 1, {
+  upgrade(db) {
+    if (!db.objectStoreNames.contains(STORE_NAME)) {
+      db.createObjectStore(STORE_NAME, { keyPath: "id" });
     }
   },
 });
